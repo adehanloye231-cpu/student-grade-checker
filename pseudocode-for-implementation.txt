@@ -1,0 +1,10 @@
+Keep It Simple -  KIS To beginners level
+
+FOLLOW This steps to achieve it:
+
+1. Get values from inputs
+2. Convert them to numbers
+3. Calculate total
+4. Calculate average
+5. Use if...else if...else to determine gradeValue
+6. Display results

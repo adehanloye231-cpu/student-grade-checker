@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student gradeValue Checker</title>
+    <!-- external css link -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Left Section -->
+        <div class="form-section">
+
+            <h1>Student gradeValue Checker</h1>
+
+            <div class="input-group">
+                <label>English</label>
+                <input type="number" id="english" placeholder="Enter score">
+            </div>
+
+            <div class="input-group">
+                <label>Mathematics</label>
+                <input type="number" id="maths" placeholder="Enter score">
+            </div>
+
+            <div class="input-group">
+                <label>Physics</label>
+                <input type="number" id="physics" placeholder="Enter score">
+            </div>
+
+            <div class="input-group">
+                <label>Chemistry</label>
+                <input type="number" id="chemistry" placeholder="Enter score">
+            </div>
+
+            <div class="input-group">
+                <label>Computer</label>
+                <input type="number" id="computer" placeholder="Enter score">
+            </div>
+
+            <button id="checkBtn" onclick="resultChecker();">Check Result</button>
+
+        </div>
+
+        <!-- Right Section -->
+        <div class="result-section">
+
+            <div class="result-card">
+                <h2>Total Marks</h2>
+                <p id="total">0</p>
+            </div>
+
+            <div class="result-card">
+                <h2>Average</h2>
+                <p id="average">0</p>
+            </div>
+
+            <div class="result-card">
+                <h2>Grade</h2>
+                <p id="grade">Your Grade is:<span id="gradeValue"></span></p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- external js -->
+    <script src="js/main.js"></script>
+</body>
+</html>
